@@ -1,0 +1,15 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code settings
+.vscode/
+
+# Ignore large datasets if accidentally dropped here
+# (Excluding the sample datasets in Images/ which we want to keep)
+*.zip
+*.tar.gz
